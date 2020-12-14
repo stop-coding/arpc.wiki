@@ -1,0 +1,3 @@
+Welcome to the arpc wiki!
+arpc是基于XIO封装的多线程安全通信实例；
+支持多通道、高并发场景
